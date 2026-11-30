@@ -96,6 +96,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Track your spending using email alerts (or bank sync)</div>
 </a>
 
+<a class="item" href="https://github.com/armanckeser/kumbara" target="_blank">
+  <div class="item-title"><img src="/img/applogos/kumbara.png" title="Kumbara logo"> Kumbara</div>
+  <div class="item-desc">Self-hosted budgeting app that files transactions by merchant and tracks RSUs</div>
+</a>
+
 <a class="item" href="https://github.com/CodeWithCJ/SparkyBudget" target="_blank">
   <div class="item-title"><img src="/img/applogos/SparkyBudget.png" title="Sparky Budget">Sparky Budget</div>
   <div class="item-desc">Simple Budgeting, Powerful Results</div>
