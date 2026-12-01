@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://econumo.com" target="_blank">
+  <div class="item-title"><img src="/img/applogos/econumo.png" title="Econumo logo"> Econumo</div>
+  <div class="item-desc">Multi-currency budgeting for individuals and families. Open source: use the cloud or self-host it.</div>
+</a>
+
 </div>
 
 <script>
