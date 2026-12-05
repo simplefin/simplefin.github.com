@@ -66,6 +66,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
 
 <div class="app-list">
 
+<a class="item" href="https://www.balvault.com" target="_blank">
+  <div class="item-title"><img src="/img/applogos/BalVault.png" title="BalVault logo"> BalVault</div>
+  <div class="item-desc">Pulls current bank, card and loan balances into a local CSV that LibreOffice Calc or Excel links to. One-time purchase, Windows — no account with us, no cloud, balances never leave your PC.</div>
+</a>
+
 <a class="item" href="https://bowbudget.com/" target="_blank">
   <div class="item-title"><img src="/img/applogos/bow-logo.png" title="Bow logo"> Bow</div>
   <div class="item-desc">Aim every dollar.</div>
