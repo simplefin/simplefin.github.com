@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://meridianfinance.us/" target="_blank">
+  <div class="item-title"><img src="/img/applogos/meridian.png" title="Meridian logo"> Meridian</div>
+  <div class="item-desc">Private household finance for Mac, paid once</div>
+</a>
+
 </div>
 
 <script>
