@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://www.blitzave.com/" target="_blank">
+  <div class="item-title"><img src="/img/applogos/blitzave.png" title="BlitZave logo"> BlitZave</div>
+  <div class="item-desc">A calm, open-source personal finance app that runs on your own laptop</div>
+</a>
+
 </div>
 
 <script>
