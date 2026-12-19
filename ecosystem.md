@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://urbudget.app/bank-sync/" target="_blank">
+  <div class="item-title"><img src="/img/applogos/urbudget.png" title="UrBudget logo" alt=""> UrBudget</div>
+  <div class="item-desc">Open-source envelope budgeting for desktop, iOS and Android</div>
+</a>
+
 </div>
 
 <script>
