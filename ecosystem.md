@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://zerosumapp.com" target="_blank">
+  <div class="item-title"><img src="/img/applogos/zerosum.png" title="Zerosum logo"> Zerosum</div>
+  <div class="item-desc">Zero-based budgeting for the web, iPhone and Android</div>
+</a>
+
 </div>
 
 <script>
