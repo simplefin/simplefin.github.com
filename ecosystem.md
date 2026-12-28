@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://ebenezermoney.com" target="_blank">
+  <div class="item-title"><img src="/img/applogos/ebenezermoney.png" title="Ebenezer Money logo"> Ebenezer Money</div>
+  <div class="item-desc">Free, local-first personal finance register, portfolio backtester, and U.S. retirement tax simulator in Python &amp; SQLite.</div>
+</a>
+
 </div>
 
 <script>
