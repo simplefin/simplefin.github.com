@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://letterdex.app/" target="_blank">
+  <div class="item-title"><img src="/img/applogos/letterdex.png" title="LetterDex logo"> LetterDex</div>
+  <div class="item-desc">Email app for Windows that finds the bills in your mail and reads your cash and card balances through SimpleFIN Bridge.</div>
+</a>
+
 </div>
 
 <script>
