@@ -158,6 +158,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Privacy-focused net worth and personal finance tracking app</div>
 </a>
 
+<a class="item" href="https://eachcent.app" target="_blank">
+  <div class="item-title"><img src="/img/applogos/eachcent.png" title="Eachcent logo"> Eachcent</div>
+  <div class="item-desc">Zero-based budgeting for U.S. households, with bank sync through your own SimpleFIN account</div>
+</a>
+
 </div>
 
 <script>
