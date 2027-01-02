@@ -101,6 +101,11 @@ To add to this list, <a href="https://github.com/simplefin/simplefin.github.com/
   <div class="item-desc">Simple Budgeting, Powerful Results</div>
 </a>
 
+<a class="item" href="https://supplycache.app" target="_blank">
+  <div class="item-title"><img src="/img/applogos/supplycache.png" title="Supply Cache logo"> Supply Cache</div>
+  <div class="item-desc">Open-source finance tracker for your household that you run on your own computer.</div>
+</a>
+
 <a class="item" href="https://zapyeti.com" target="_blank">
   <div class="item-title"><img src="/img/applogos/zapyeti.png" title="ZapYeti logo"> ZapYeti</div>
   <div class="item-desc">Debt payoff calculator and tracker</div>
